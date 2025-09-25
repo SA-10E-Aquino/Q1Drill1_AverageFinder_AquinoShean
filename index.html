@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+     <!-- Standard favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon-64x64.png">
+    <link rel="icon" type="image/png" sizes="128x128" href="favicon-128x128.png">
+
+    <!-- High-resolution favicon for Retina & Mobile -->
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="android-chrome-512x512.png">
+
+    <link rel="manifest" href="site.webmanifest">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <title>Average Finder App</title>
+
+
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            background-color: #eafaf1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            width: 360px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        h1 {
+           color: #1e8449;
+           margin-bottom: 5px;
+        }
+
+        h3 {
+            color: #566573;
+            margin-bottom: 20px;
+            font-weight: normal;
+        }
+
+       input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 12px;
+            border: 1px solid #bbb;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #27ae60;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        #average, #result {
+            font-weight: bold;
+            color: #1e8449;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Average Finder</h1>
+        <h3> Check if you passed your quizzes</h3>
+
+        <input id="score1" type="number" min="0" max="100" placeholder="Enter first score">
+        <input id="score2" type="number" min="0" max="100" placeholder="Enter second score">
+
+        <button py-click="check_average">Calculate</button>
+
+        <p>Average: <span id="average"></span></p>
+        <p>Status: <span id="result"></span></p>
+    </div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
